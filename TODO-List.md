@@ -1,4 +1,4 @@
-Things left to do before launch:
+## Things left to do before launch ##
 * Confirm enough Nessus licenses are available for our Production instances
 * Verify full scans of CAL and other sites work as expected
 * Take best guess at size of boxes for nmap and nessus (better to be too beefy at first?)
@@ -6,7 +6,7 @@ Things left to do before launch:
   - nmap: TBD
 * Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
 
-Other things to do after launch that we don't want to forget about:
+## Other things to do after launch that we don't want to forget about ##
 * Set up NVD sync script
 * Automate Nessus license key, user setup, policy deployment
 * Update to licensed MaxMind GeoIP2 database (docker container and aws deployment)
