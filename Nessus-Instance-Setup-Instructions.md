@@ -1,5 +1,6 @@
-After spinning up a new Nessus instance, follow these steps to prepare it for use with CyHy:
+# Nessus instance setup #
 
+After spinning up a new Nessus instance, follow these steps to prepare it for use with CyHy:
 1. Stop Nessus service: `sudo service nessusd stop`
 1. Register license key: `sudo /opt/nessus/sbin/nessuscli fetch --register-only <activationcode>` (temporary 7-day codes available [here](https://www.tenable.com/how-to-buy).)
 1. Create scanner user (as admin): `sudo /opt/nessus/sbin/nessuscli adduser <username>`
