@@ -7,11 +7,11 @@ After spinning up a new Nessus instance, follow these steps to prepare it for us
 1. Rebuild plugin database: `sudo /opt/nessus/sbin/nessusd -R`
 1. Start Nessus service: `sudo service nessusd start`
 1. Set up ssh tunnel from your local machine to the Nessus instance (add lines below to `~/.ssh/config`):
-```
-Host <bastion_host_IP>
-  User <ssh username>
-  LocalForward 18834 vulnscan1:8834
-```
+    ```
+    Host <bastion_host_IP>
+      User <ssh username>
+      LocalForward 18834 vulnscan1:8834
+    ```
 1. Open browser, go to https://localhost:18834
 1. Login with Nessus user created above
 1. Import cyhy-base scan policy
