@@ -15,3 +15,4 @@
   https://download.maxmind.com/app/geoip_download?edition_id=GeoIP2-City&license_key=rOV57jX1AN9f&suffix=tar.gz
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
 * Review all EC2 instances and volumes to determine if they should be resized
+* Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
