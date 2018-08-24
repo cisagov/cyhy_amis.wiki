@@ -14,3 +14,4 @@
 * Update to licensed MaxMind GeoIP2 database (docker container and aws deployment)
   https://download.maxmind.com/app/geoip_download?edition_id=GeoIP2-City&license_key=rOV57jX1AN9f&suffix=tar.gz
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
+* Review all EC2 instances and volumes to determine if they should be resized
