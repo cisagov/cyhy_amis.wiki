@@ -1,9 +1,10 @@
 ## Things left to do before launch ##
-* Confirm enough Nessus licenses are available for our Production instances
-* Verify full scans of CAL and other sites work as expected
-* Take best guess at size of boxes for nmap and nessus (better to be too beefy at first?)
+* ~~Confirm enough Nessus licenses are available for our Production instances~~
+* ~~Verify full scans of CAL and other sites work as expected~~
+* ~~Take best guess at EC2 instance types (better to be too beefy at first)~~
+  - Mongo: m4.10xlarge
   - Nessus: m4.2xlarge
-  - nmap: TBD
+  - nmap: t2.large
 * Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
 
 ## Other things to do after launch that we don't want to forget about ##
