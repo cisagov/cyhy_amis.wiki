@@ -17,3 +17,4 @@
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
 * Review all EC2 instances and volumes to determine if they should be resized
 * Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
+* Look at increasing the ephemeral port range for the nmap boxes.  cat /proc/sys/net/ipv4/ip_local_port_range
