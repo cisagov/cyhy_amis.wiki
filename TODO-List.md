@@ -2,12 +2,13 @@
 * ~~Confirm enough Nessus licenses are available for our Production instances~~
 * ~~Verify full scans of CAL and other sites work as expected~~
 * ~~Take best guess at EC2 instance types (better to be too beefy at first)~~
-  - Mongo: m4.10xlarge
+  - Mongo: m4.10xlarge (temporarily set to m4.2xlarge, due to AWS resource limits)
   - Nessus: m4.2xlarge
   - nmap: t2.large
 * Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
 
 ## Other things to do after launch that we don't want to forget about ##
+* Change mongo instance from m4.2xlarge to m4.10xlarge
 * Set up NVD sync script
 * Set up cyhy-archive (weekly archive script) and decide where archived data should be sent to
 * Automate Nessus license key, user setup, policy deployment
