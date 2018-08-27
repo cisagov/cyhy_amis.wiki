@@ -13,7 +13,7 @@
 * Automate Nessus ~~license key, user setup,~~ policy deployment
 * Set up NVD sync script
 * Set up cyhy-archive (weekly archive script) and decide where archived data should be sent to
-* Look at increasing the ephemeral port range for the nmap boxes.  cat /proc/sys/net/ipv4/ip_local_port_range
+* Look at increasing the ephemeral port range for the nmap boxes.  `cat /proc/sys/net/ipv4/ip_local_port_range`
 * Set up CyHy team members with CyHy tools that can access DB in AWS
 * Change mongo instance from m4.2xlarge to m4.10xlarge (when limit is increased by AWS)
 * Update to licensed MaxMind GeoIP2 database (docker container and aws deployment)
