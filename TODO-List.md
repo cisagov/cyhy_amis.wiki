@@ -22,4 +22,5 @@
 * Review all EC2 instances and volumes to determine if they should be resized
 * Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
 * Get CyHy dashboard up and running again
-
+* Set up MongoDB replication
+* Set up standby instances for CyHy in case we need to move to a different AWS availability zone
