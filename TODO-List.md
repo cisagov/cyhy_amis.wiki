@@ -8,6 +8,7 @@
 * Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
 
 ## Other things to do after launch that we don't want to forget about ##
+* Set correct reply-to address for CyHy reports
 * Set up automated CyHy reports in AWS
 * Automate Nessus ~~license key, user setup,~~ policy deployment
 * Set up NVD sync script
@@ -20,3 +21,5 @@
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
 * Review all EC2 instances and volumes to determine if they should be resized
 * Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
+* Get CyHy dashboard up and running again
+
