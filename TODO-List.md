@@ -8,13 +8,15 @@
 * Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
 
 ## Other things to do after launch that we don't want to forget about ##
-* Change mongo instance from m4.2xlarge to m4.10xlarge
+* Set up automated CyHy reports in AWS
+* Automate Nessus ~~license key, user setup,~~ policy deployment
 * Set up NVD sync script
 * Set up cyhy-archive (weekly archive script) and decide where archived data should be sent to
-* Automate Nessus license key, user setup, policy deployment
+* Look at increasing the ephemeral port range for the nmap boxes.  cat /proc/sys/net/ipv4/ip_local_port_range
+* Set up CyHy team members with CyHy tools that can access DB in AWS
+* Change mongo instance from m4.2xlarge to m4.10xlarge (when limit is increased by AWS)
 * Update to licensed MaxMind GeoIP2 database (docker container and aws deployment)
   https://download.maxmind.com/app/geoip_download?edition_id=GeoIP2-City&license_key=rOV57jX1AN9f&suffix=tar.gz
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
 * Review all EC2 instances and volumes to determine if they should be resized
 * Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
-* Look at increasing the ephemeral port range for the nmap boxes.  cat /proc/sys/net/ipv4/ip_local_port_range
