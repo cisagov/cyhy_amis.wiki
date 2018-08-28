@@ -11,7 +11,7 @@
 * ~~Set correct reply-to address for CyHy reports~~
 * Set up automated CyHy reports in AWS
 * Automate Nessus ~~license key, user setup,~~ policy deployment
-* Set up NVD sync script
+* ~~Set up NVD sync script~~
 * Set up cyhy-archive (weekly archive script) and decide where archived data should be sent to
 * Look at increasing the ephemeral port range for the nmap boxes.  `cat /proc/sys/net/ipv4/ip_local_port_range`
 * Set up CyHy team members with CyHy tools that can access DB in AWS
