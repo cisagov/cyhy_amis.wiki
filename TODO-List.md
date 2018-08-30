@@ -26,5 +26,6 @@
 * Set up MongoDB replication
 
 ## Longer-term things we don't want to forget about ##
+* Add memory and disk usage monitoring and alerting
 * Set up standby instances for CyHy in case we need to move to a different AWS availability zone
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
