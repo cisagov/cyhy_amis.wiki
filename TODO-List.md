@@ -30,3 +30,4 @@
 * Add memory and disk usage monitoring and alerting
 * Set up standby instances for CyHy in case we need to move to a different AWS availability zone
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
+* Upgrade to newer version of MongoDB, running on newer version of Debian
