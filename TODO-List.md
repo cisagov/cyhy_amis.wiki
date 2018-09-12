@@ -1,13 +1,4 @@
-## Things left to do before launch ##
-* ~~Confirm enough Nessus licenses are available for our Production instances~~
-* ~~Verify full scans of CAL and other sites work as expected~~
-* ~~Take best guess at EC2 instance types (better to be too beefy at first)~~
-  - Mongo: m4.10xlarge ~~(temporarily set to m4.2xlarge, due to AWS resource limits)~~
-  - Nessus: m4.2xlarge
-  - nmap: t2.large
-* Ensure that Production workspace can be safely terraformed from current state to launch state **without nuking existing MongoDB data**
-
-## Other things to do after launch that we don't want to forget about ##
+## Things to do after launch that we don't want to forget about ##
 * ~~Set correct reply-to address for CyHy reports~~
 * ~~Set up automated CyHy reports in AWS~~
 * ~~Automate Nessus license key, user setup, policy deployment~~
@@ -22,14 +13,15 @@
 * ~~Enable nmap instances to be destroyed/created without losing their current work~~
 * ~~Enable Nessus instances to be destroyed/created without losing their current work~~
 * Review all EC2 instances and volumes to determine if they should be resized
-* Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
 * Get CyHy dashboard up and running again
 * Set up MongoDB replication
-* Upgrade to newest version of MongoDB
+
 
 ## Longer-term things we don't want to forget about ##
+* Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
+* Make all commander options (e.g. "IPS_PER_NETSCAN1_JOB") modifiable via config file
 * Move all CyHy code to Python 3
-* Add memory and disk usage monitoring and alerting
+* Add memory and disk usage monitoring and alerting (EC2 instances)
 * Set up standby instances for CyHy in case we need to move to a different AWS availability zone
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
 * Upgrade to newer version of MongoDB, running on newer version of Debian
