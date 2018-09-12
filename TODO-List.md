@@ -25,8 +25,10 @@
 * Make commander more resilient- if any resource (database, scanner) is unavailable, gracefully wait until it becomes available; alert when a sane timeout has been reached
 * Get CyHy dashboard up and running again
 * Set up MongoDB replication
+* Upgrade to newest version of MongoDB
 
 ## Longer-term things we don't want to forget about ##
+* Move all CyHy code to Python 3
 * Add memory and disk usage monitoring and alerting
 * Set up standby instances for CyHy in case we need to move to a different AWS availability zone
 * Create a mechanism to watch for scans that have been in RUNNING status for "too long" and alert us
