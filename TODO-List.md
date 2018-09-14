@@ -9,7 +9,6 @@
 * ~~Set up CyHy team members with CyHy tools that can access DB in AWS~~
 * ~~Change mongo instance from m4.2xlarge to m4.10xlarge (when limit is increased by AWS)~~
 * Update to licensed MaxMind GeoIP2 database (docker container and aws deployment)
-  https://download.maxmind.com/app/geoip_download?edition_id=GeoIP2-City&license_key=rOV57jX1AN9f&suffix=tar.gz
 * ~~Enable nmap instances to be destroyed/created without losing their current work~~
 * ~~Enable Nessus instances to be destroyed/created without losing their current work~~
 * Review all EC2 instances and volumes to determine if they should be resized
